@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background-color: #121212;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+.banner {
+  background-image: url('images/tim-mossholder-_YwD-QZMW8c-unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.banner-content {
+  background: rgba(18,18,18,0.6);
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.banner h1 {
+  font-size: 2.5rem;
+  color: #f1e4ff;
+  margin-bottom: 0.5rem;
+}
+
+.banner p {
+  font-size: 1.2rem;
+  color: #dcd0ff;
+}
+
+.container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 2rem;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+h2 {
+  color: #f1e4ff;
+  margin-top: 2rem;
+}
+
+p {
+  margin-bottom: 1.5rem;
+  color: #ccc;
+}
+
+a {
+  background-image: linear-gradient(120deg, #7a4dff, #d94eff);
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  background-image: linear-gradient(120deg, #5b2eb1, #a62acc);
+  transform: scale(1.05);
+}
+
+@media (max-width: 1200px) {
+  .container {
+    max-width: 800px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner h1 {
+    font-size: 2rem;
+  }
+
+  .banner p {
+    font-size: 1rem;
+  }
+
+  .container {
+    margin: 30px auto;
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .banner {
+    height: 300px;
+  }
+
+  .banner h1 {
+    font-size: 1.5rem;
+  }
+
+  .banner p {
+    font-size: 0.9rem;
+  }
+}
